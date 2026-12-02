@@ -1,54 +1,111 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
 
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
-  
-  <title>Frontend Mentor | Newsletter sign-up form with success message</title>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
-</head>
-<body>
+    <title>
+      Frontend Mentor | Newsletter sign-up form with success message
+    </title>
 
-  <!-- Sign-up form start -->
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 0.6875rem;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
 
-  Stay updated!
+  <body>
+    <main class="container">
+      <!-- Sign-up form start -->
+      <section class="signup">
+        <div class="signup-container">
+          <div class="newsletter-benefits">
+            <h1>Stay updated!</h1>
 
-  Join 60,000+ product managers receiving monthly updates on:
+            <p>Join 60,000+ product managers receiving monthly updates on:</p>
 
-  Product discovery and building what matters
-  Measuring to ensure updates are a success
-  And much more!
+            <ul>
+              <li>
+                <img src="./assets/images/icon-list.svg" alt="" />Product
+                discovery and building what matters
+              </li>
 
-  Email address
-  email@company.com
+              <li>
+                <img src="./assets/images/icon-list.svg" alt="" />Measuring to
+                ensure updates are a success
+              </li>
 
-  Subscribe to monthly newsletter
+              <li>
+                <img src="./assets/images/icon-list.svg" alt="" />And much more!
+              </li>
+            </ul>
+          </div>
 
-  <!-- Sign-up form end -->
+          <form class="signup-form">
+            <label for="email">Email address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              autocomplete="email"
+              aria-invalid="false"
+              aria-describedby="email-error"
+              placeholder="email@company.com"
+              required
+            />
+            <span id="email-error" class="error-message"></span>
+            <button type="submit">Subscribe to monthly newsletter</button>
+          </form>
+        </div>
+        <picture>
+          <source
+            media="(min-width: 1000px)"
+            srcset="./assets/images/illustration-sign-up-desktop.svg"
+          />
+          <source
+            media="(min-width: 600px)"
+            srcset="./assets/images/illustration-sign-up-tablet.svg"
+          />
+          <img src="./assets/images/illustration-sign-up-mobile.svg" alt="" />
+        </picture>
+        <!-- Sign-up form end -->
+      </section>
 
-  <!-- Success message start -->
+      <section class="success">
+        <!-- Success message start -->
+        <div class="success-message">
+          <h1>Thanks for subscribing!</h1>
 
-  Thanks for subscribing!
+          <p>
+            A confirmation email has been sent to ash@loremcompany.com. Please
+            open it and click the button inside to confirm your subscription.
+          </p>
+        </div>
+        <button id="dismiss-message">Dismiss message</button>
 
-  A confirmation email has been sent to ash@loremcompany.com. 
-  Please open it and click the button inside to confirm your subscription.
+        <!-- Success message end -->
+      </section>
+    </main>
 
-  Dismiss message
-
-  <!-- Success message end -->
-  
-  <footer class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </footer>
-</body>
+    <footer class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a href="https://github.com/AK-Fwana">AK-Fwana</a>.
+    </footer>
+  </body>
 </html>
